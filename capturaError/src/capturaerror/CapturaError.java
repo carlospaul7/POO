@@ -19,13 +19,17 @@ public class CapturaError {
     public static void main(String[] args) {
         // TODO code application logic here
         Scanner sc = new Scanner(System.in);
-        System.out.println("Ingrese el numerado:");
-        int n1 = sc.nextInt();
-        System.out.println("Ingrese el denominador");
-        int n2 = sc.nextInt();
-        int rpta = n1/n2;
-        
-        
+        try{
+            System.out.println("Ingrese el numerado:");
+            int n1 = sc.nextInt();
+            System.out.println("Ingrese el denominador");
+            int n2 = sc.nextInt();
+            int rpta = n1/n2;
+            System.out.println("la respuesta es " + rpta);
+        }catch (ArithmeticException e){
+            System.out.println("ERROR : Division por cero");
+        }
+        System.out.println("Finalizacion del programa");
     }
     
 }
