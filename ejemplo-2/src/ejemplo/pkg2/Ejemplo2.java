@@ -4,6 +4,7 @@
  * and open the template in the editor.
  */
 package ejemplo.pkg2;
+import java.util.Scanner;
 
 /**
  *
@@ -16,7 +17,10 @@ public class Ejemplo2 {
      */
     public static void main(String[] args) {
         // TODO code application logic here
+        Scanner sc = new Scanner(System.in);
         System.out.println("Imprimir pantalla");
+        int n1 = sc.nextInt();
+        System.out.println("fin");
     }
     
 }
