@@ -21,6 +21,7 @@ public class Ejemplo2 {
         System.out.println("Imprimir pantalla");
         int n1 = sc.nextInt();
         System.out.println("fin");
+        System.out.println("Colaborando con github");
     }
     
 }
